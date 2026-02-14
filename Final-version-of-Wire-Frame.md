@@ -6,3 +6,4 @@
  * a SQLite DB to store all data
  * ZXing (Zebra Crossing) open source libraries to handle all QRCodes/barcodes
  * ability to print  
+<img width="599" height="1243" alt="image" src="https://github.com/user-attachments/assets/10b69271-a1f8-4408-be26-3977ca54cf30" />
