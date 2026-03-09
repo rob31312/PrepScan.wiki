@@ -1,1 +1,3 @@
 Welcome to the PrepScan wiki!
+
+People that prepare for disasters call themselves "preppers". They often prepare in many ways, such as designing a home that is self sufficient and hardening it against intruders. They typically store a lot of supplies as well, which is the subject of this app. This project develops an Android application using Java that inventories emergency supplies. The creates and scans QR codes using the ZXing (Zebra Crossing) open source libraries to catalog containers and their contents. Data is stored in a SQLite database and kept on the Android device only, with no cloud storage or cloud services required. A user can add and edit containers with the ability to print out their inventory.
